@@ -9,25 +9,25 @@ class Herald < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.12.0-beta.1/herald-v0.12.0-beta.1-darwin-arm64.tar.gz"
-      sha256 "cca39a0e4d4c66368285a3635c1c5cc60d2b1cfeeba8af4a2ea880f7d890c852"
+      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.13.0-beta.1/herald-v0.13.0-beta.1-darwin-arm64.tar.gz"
+      sha256 "c41b0d68a2ad5ec98841ccb4034768ca12bbb3afc0444ee0b5af5de1e1d85fed"
     end
 
     on_intel do
-      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.12.0-beta.1/herald-v0.12.0-beta.1-darwin-amd64.tar.gz"
-      sha256 "741ada96907d8f55439ce3af35f706f721eff9b4ab9cdd8e0bf2183520b59e08"
+      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.13.0-beta.1/herald-v0.13.0-beta.1-darwin-amd64.tar.gz"
+      sha256 "6675f6f03d8af13e07fc55292f86395591b29987bb2c7755972b48f22c492d1f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.12.0-beta.1/herald-v0.12.0-beta.1-linux-arm64.tar.gz"
-      sha256 "3c7415be7c3e2157b1828b007a38ee43f55f6cacabb388eb2932a649be73f4ae"
+      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.13.0-beta.1/herald-v0.13.0-beta.1-linux-arm64.tar.gz"
+      sha256 "19a3be51f787e3fc6d3e559a98bbfe022534bd2f01a43a4ef8f855cba10c50d4"
     end
 
     on_intel do
-      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.12.0-beta.1/herald-v0.12.0-beta.1-linux-amd64.tar.gz"
-      sha256 "6e1434e4bf9926982a90aa50296a9a224af87529b5699db397ef0dcc220b7ec4"
+      url "https://github.com/herald-email/herald-mail-app/releases/download/v0.13.0-beta.1/herald-v0.13.0-beta.1-linux-amd64.tar.gz"
+      sha256 "9cd9c99f56ab7a977a1be7990275bccf9e2bd2f85e73787cccc4f2ec2cfafaa2"
     end
   end
 
